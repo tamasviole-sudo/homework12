@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindful Notes | Дневник идей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>✧ Mindful Notes ✧</h1>
+        <p>Записывайте идеи • находите вдохновение</p>
+    </div>
+
+    <div class="dashboard">
+        <!-- Блок заметок -->
+        <div class="notes-card">
+            <h2>📝 Мои заметки</h2>
+            <form id="noteForm">
+                <textarea id="noteText" placeholder="Ваша мысль... (до 100 символов)" rows="2" maxlength="100"></textarea>
+                <div id="formError" class="error-msg"></div>
+                <button type="submit">➕ Добавить заметку</button>
+            </form>
+            <div class="notes-counter">📌 Всего: <span id="notesCount">0</span></div>
+            <ul id="notesList" class="notes-list"></ul>
+        </div>
+
+        <!-- Блок слайдера -->
+        <div class="slider-card">
+            <h2>🌿 Галерея вдохновения</h2>
+            <div class="slider-container">
+                <button class="slider-btn" id="prevSlide">❮</button>
+                <img id="sliderImage" class="slider-image" alt="inspiration">
+                <button class="slider-btn" id="nextSlide">❯</button>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </div>
+
+    <!-- Кнопка для модального окна -->
+    <button id="openModalBtn" class="info-btn">📖 О проекте</button>
+</div>
+
+<!-- Модальное окно (описание для простого пользователя) -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" id="closeModalBtn">&times;</span>
+        <h3>🌙 О Mindful Notes</h3>
+        <p><strong>Mindful Notes</strong> — это ваш личный дневник для быстрых записей и место для визуального вдохновения.</p>
+        <p>📝 <strong>Как работать с заметками?</strong><br>
+        Просто напишите что-нибудь в поле слева и нажмите «Добавить заметку». Каждая мысль появляется в списке. Если заметка больше не нужна — нажмите на кнопку «Удалить» рядом с ней. Счётчик вверху показывает, сколько всего заметок у вас сейчас.</p>
+        <p>🖼️ <strong>Что такое галерея вдохновения?</strong><br>
+        Справа вы видите красивые картинки. Листайте их с помощью кнопок «❮» и «❯» или просто нажимайте на кружочки внизу — так вы быстро переключитесь на нужное изображение.</p>
+        <p>💡 <strong>Почему «осознанные заметки»?</strong><br>
+        Мы верим, что фиксация мыслей и созерцание приятных образов помогают быть спокойнее и продуктивнее. Записывайте идеи, планируйте дела или просто сохраняйте моменты — всё просто и без лишнего.</p>
+        <p style="margin-top: 1rem;">✨ <em>«Маленькие записи создают большие перемены»</em></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
